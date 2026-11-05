@@ -8,7 +8,8 @@
 
 
 
-GO BEYOND ✴️✳️
+GO BEYOND ✴️✳️ ![ezgif.com-crop.gif](https://github.com/user-attachments/assets/61cb0eac-818f-47f8-8596-a030eae6021a)
+
 
 
 ![˚࿔ 𝐌𝐲 𝐡𝐞𝐫𝐨 𝐚𝐜𝐚𝐝𝐞𝐦𝐢𝐚 ˚꣑ৎ _ᐟ.jpeg](https://github.com/user-attachments/assets/0062570f-e361-4d6b-90d5-9737eaca8adf)
